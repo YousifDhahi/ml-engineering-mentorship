@@ -16,3 +16,8 @@ Each lecture folder contains:
 Python, Git, Linux, PyArrow, Pandas, SQL, Docker, FastAPI
 
 Lecture 04 workflow practice
+
+
+### Lecture 05: SQL Basics
+
+In this lecture, I learned how to write SQL queries using SELECT, WHERE, ORDER BY, JOIN, GROUP BY, and HAVING. I also practiced filtering data, combining tables, and calculating results. All lecture files and queries are saved in the `lecture_05/` folder.
