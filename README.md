@@ -7,6 +7,7 @@ Production Systems, and AI Agents — built for UAE/Qatar job market.
 - [x] Lecture 02 — Git Basics
 - [x] Lecture 03 — Git Branching
 - [x] Lecture 04 — Git Workflow
+- [x] Lecture 05 — SQL Basics 
 
 ## Structure
 Each lecture folder contains:
